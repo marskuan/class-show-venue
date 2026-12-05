@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三乙班展 全面檢查（表單 vs 電力圖 vs 預約清單）</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e3e6; --bad:#b42318; --badbg:#fdecea; --warn:#9a5b00; --warnbg:#fff4e0; --ok:#1f7a3a; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 14px 40px; font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; color:var(--ink); font-size:14px; line-height:1.55; }
+  .wrap { max-width:1180px; margin:0 auto; }
+  h1 { font-size:21px; margin:0 0 4px; }
+  h2 { font-size:17px; margin:28px 0 8px; padding-top:6px; border-top:2px solid var(--ink); }
+  .sub { color:var(--muted); font-size:12.5px; margin:0 0 14px; }
+  .scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  table { border-collapse:collapse; width:100%; }
+  th { text-align:left; font-size:12px; color:var(--muted); font-weight:600; padding:7px 8px; border-bottom:2px solid var(--ink); white-space:nowrap; background:#fff; position:sticky; top:0; }
+  td { padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.name { font-weight:600; white-space:nowrap; }
+  .bad { color:var(--bad); }
+  .warn { color:var(--warn); }
+  .ok { color:var(--ok); }
+  .tag { display:inline-block; font-size:12px; border-radius:4px; padding:0 5px; margin:1px 3px 1px 0; white-space:nowrap; }
+  .tag.bad { background:var(--badbg); }
+  .tag.warn { background:var(--warnbg); }
+  .muted { color:var(--muted); }
+  .cards { display:flex; flex-wrap:wrap; gap:10px; margin:6px 0 4px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:10px 14px; min-width:150px; }
+  .card b { display:block; font-size:19px; font-variant-numeric:tabular-nums; }
+  .card span { font-size:12px; color:var(--muted); }
+  ul { margin:4px 0 8px; padding-left:20px; }
+  .people td { font-size:13px; }
+  .people td.small { min-width:150px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>三乙期末班展　全面檢查</h1>
+<p class="sub">資料來源：Google 試算表「期末班展表單 (回覆)」（表單回覆 1、器材總表、填寫狀況）、「3. 團體預約清單」、2檔改.pdf 電力圖、班展場務組工作表.xlsx（變更紀錄）。全部只讀，沒有改任何原檔。2026/12/05 檢查。</p>
+
+<div class="cards">
+  <div class="card"><b class="bad">6 人</b><span>電力圖上有、但不在班上 49 人名單</span></div>
+  <div class="card"><b class="bad">6 人</b><span>有填表單、但電力圖上沒有</span></div>
+  <div class="card"><b class="bad">36 / 43</b><span>件作品跟電力圖對不上（31 件數字不同、5 件圖上沒有）</span></div>
+  <div class="card"><b>172.72 A</b><span>表單總電流（43 件，未含 Ismail）</span></div>
+</div>
+
+<h2>1. 名單</h2>
+<div class="scroll"><table>
+<thead><tr><th>狀況</th><th>人</th><th>說明</th></tr></thead>
+<tbody>
+<tr><td class="bad">電力圖上有，但不在班上名單</td><td>張菀庭、曹書豪、李翊甄、黃磊、曾紜暄、蔡雨錤</td><td>「填寫狀況」49 人名單裡沒有這 6 人，表單也沒有他們的回覆</td></tr>
+<tr><td class="bad">有填表單，電力圖上沒有</td><td>林安卓、黃琬晴、賀昭馨、黃冠文、Samuel、Ismail</td><td>其中黃琬晴 10A、Samuel 12A，用電量很大</td></tr>
+<tr><td class="warn">沒填表單，但電力圖上有</td><td>楊廂甯、黃子宸、鄭涵如</td><td>電力圖上的數字不知道從哪來</td></tr>
+<tr><td class="warn">沒填表單，電力圖上也沒有</td><td>黃宸</td><td></td></tr>
+<tr><td class="warn">遲交</td><td>吳亮妍</td><td>12/4 15:24 送出，晚了 24 分鐘；「填寫狀況」還寫未填，「器材總表」沒算到她</td></tr>
+<tr><td class="warn">合作作品被拆開</td><td>劉純安＋黃琮婷</td><td>表單是同一件作品（Cube H3-1、3 座 5.6A），電力圖畫成兩個攤位、各 1 座 0.5A</td></tr>
+<tr><td class="warn">填了兩次</td><td>朱星柔</td><td>以 12/3 那份為準（3 座 4.2A，不借螢幕）</td></tr>
+</tbody></table></div>
+<p class="muted">結論：班上 49 人中 45 人有填（含遲交的吳亮妍），4 人沒填。作品共 44 件（劉純安＋黃琮婷算一件，Ismail 填的是英文表單）。</p>
+
+<h2>2. 用電：表單 vs 電力圖</h2>
+<ul>
+  <li>表單 43 件作品（未含 Ismail）：<b>插頭 109 座、電流 172.72A</b>。已套用 LINE 的修改：李佳霖 7.5A、曾郁煊 5A。</li>
+  <li>電力圖總共 182.65A，但人不一樣，數字也幾乎都不一樣，<b class="bad">不能直接拿來分配</b>。</li>
+  <li>14 條迴路上限合計 184.5A。表單的 172.72A 已經用掉 94%，還沒算 Ismail 和 4 個沒填的人。照每條迴路只用 80% 的建議，總共只能用 147.6A。</li>
+  <li>Samuel 12A、黃琬晴 10A 兩件就有 22A。如果他們改到別的空間（暗房、A507 等）另外接電，展場會比較好分配。</li>
+</ul>
+<p class="muted">電力圖跟表單數字一樣的只有 7 件：黃佳懿、張沂如、黃家凱、吳晏靚、洪依樺、李佳霖（7.5A）、曾郁煊（5A）。每個人的差異見第 5 節。</p>
+
+<h2>3. 器材缺口：需求 vs 預約清單</h2>
+<div class="scroll"><table>
+<thead><tr><th>器材</th><th>需要</th><th>預約</th><th>缺</th><th>誰</th></tr></thead>
+<tbody>
+<tr><td>Cube A1</td><td class="n">4</td><td class="n">1</td><td class="n bad">3</td><td>林安卓 A1-1、洪依樺 A1-1、吳晏靚 A1-2、管英序（沒寫編號）。預約到的那個是 A1-2</td></tr>
+<tr><td>Cube B 系列</td><td class="n">6</td><td class="n">5</td><td class="n bad">1</td><td>B1：張宜盈、江宇睿、溝口璃溫、劉珈佑、顏妘容；B2：胡蝶衫。預約 B1×3、B2×2</td></tr>
+<tr><td>Cube E4</td><td class="n">1</td><td class="n">0</td><td class="n bad">1</td><td>林子格（借不到可改 F2）</td></tr>
+<tr><td>黑喇叭夾燈 長支架</td><td class="n">4</td><td class="n">3</td><td class="n bad">1</td><td>朱星柔×2、趙淳祺、賀昭馨</td></tr>
+<tr><td>白光燈泡</td><td class="n">7</td><td class="n">6</td><td class="n bad">1</td><td>朱星柔×2、李栩涵、陳香凝、溝口璃溫、黃冠文×2</td></tr>
+<tr><td>電腦螢幕 #1~14</td><td class="n">13</td><td class="n">8</td><td class="n bad">5</td><td>已扣掉李佳霖、曾郁煊</td></tr>
+<tr><td>螢幕 #19／#20／#22</td><td class="n">4</td><td class="n">0</td><td class="n bad">4</td><td>施天鶴 #19、吳晏靚 #20、陳采妍 #20、黃佳懿 #22</td></tr>
+<tr><td>方形電視</td><td class="n">2</td><td class="n">1</td><td class="n bad">1</td><td>李碧芝、<b>吳亮妍（遲交，新增）</b></td></tr>
+<tr><td>RCA 三色線／白盒子</td><td class="n">2／2</td><td class="n">1／1</td><td class="n bad">1／1</td><td>李碧芝、吳亮妍</td></tr>
+<tr><td>HDMI-HDMI</td><td class="n">10</td><td class="n">9</td><td class="n bad">1</td><td>原本 9 條＋吳亮妍</td></tr>
+<tr><td>耳機</td><td class="n">4</td><td class="n">3</td><td class="n bad">1</td><td>張沂如、廖禹涵、江宇睿、吳亮妍（李佳霖已退）</td></tr>
+<tr><td>投影機</td><td class="n">3</td><td class="n">0</td><td class="n bad">3</td><td>Ismail×2、劉珈佑（短焦）</td></tr>
+<tr><td>USB-C→HDMI</td><td class="n">1</td><td class="n">0</td><td class="n bad">1</td><td>劉珈佑</td></tr>
+<tr><td>舞台燈＋燈架、大音響</td><td class="n">1＋1</td><td class="n">0</td><td class="n bad">2</td><td>Samuel</td></tr>
+<tr><td>視源線（沒寫種類）</td><td class="n">1</td><td class="n">0</td><td class="n bad">1</td><td>陳語安</td></tr>
+<tr><td>藍芽喇叭</td><td class="n">6</td><td class="n">6</td><td class="n ok">0</td><td>剛好，含吳亮妍</td></tr>
+<tr><td>展桌、白色木桌板、黑展台、夾燈（其他）、桌燈、品字電源線、DVI-D、Truss</td><td colspan="3" class="ok">夠</td><td></td></tr>
+</tbody></table></div>
+<p class="muted">另外：林安卓、李佳霖（改投影）、Samuel、黃琬晴（Truss＋HDMI）的作品看起來都要投影，但表單沒有借投影機，要問。預約清單日期寫成「2026/12/23~202612/30」，負責人班級沒填。</p>
+
+<h2>4. 特殊需求、場地大小</h2>
+<div class="scroll"><table>
+<thead><tr><th>需求</th><th>人</th></tr></thead>
+<tbody>
+<tr><td>要靠牆</td><td>黃佳懿、施天鶴、張沂如、李佳霖、劉純安＋黃琮婷（想靠走廊的牆）、李碧芝、洪依樺、顏妘容、賀昭馨、江宇睿</td></tr>
+<tr><td>要暗／小空間</td><td>管英序（暗）、黃琬晴（小房間或攝影棚）、林子格（暗一點、小空間）、Samuel（暗房或戶外）</td></tr>
+<tr><td>要投影牆面</td><td>林安卓（離牆 2m）、劉珈佑（平整牆面）、Samuel（牆寬 350、高 250，離牆 150）、李佳霖（想借 A507）</td></tr>
+<tr><td>要亮／光線穩定</td><td>陳采妍（亮一點）、廖禹涵（光線穩定）</td></tr>
+<tr><td>指定位置</td><td>良家美（五樓中庭靠水泥牆、面向中庭窗戶）、吳亮妍（中庭靠窗 F5、旁邊不要太吵）</td></tr>
+<tr><td>其他</td><td>Samuel：天花板要能掛釣魚線，表演只有 10 分鐘，可以換場地</td></tr>
+<tr><td class="bad">佔地特別大</td><td>吳祈璇 200×200×150、黃琬晴 200×200×200、吳亮妍 180×220×120、良家美 160×130×160、劉珈佑 150×150×200、林子格 120×120×50、李佳霖 240×60×100、Samuel 整面牆。電力圖上都畫成一般小攤位</td></tr>
+</tbody></table></div>
+
+<h2>5. 每個人</h2>
+<p class="muted">「插頭／A」是表單數字；「電力圖」欄只寫跟表單不同的。</p>
+<div class="scroll"><table class="people">
+<thead><tr><th>#</th><th>姓名</th><th>佔地（cm）</th><th>展台</th><th>燈</th><th>影音、其他</th><th>插頭／A</th><th>電力圖</th><th>特殊需求</th><th>要處理</th></tr></thead>
+<tbody>
+<tr><td>1</td><td class="name">管英序</td><td>60×60×100</td><td>其他展台寫 60×120×100</td><td>黑長筒</td><td>—</td><td class="n">4／6</td><td class="bad">3座 6.25A</td><td>暗的空間</td><td>展台沒寫 Cube 編號</td></tr>
+<tr><td>2</td><td class="name">黃佳懿</td><td>80×80×100</td><td>展桌 60×60</td><td>黑長筒</td><td>螢幕 #22（附電源線）</td><td class="n">2／4</td><td class="ok">同</td><td>靠牆</td><td><span class="tag warn">沒借視源線</span><span class="tag bad">#22 沒預約</span></td></tr>
+<tr><td>3</td><td class="name">朱星柔</td><td>60×120×100</td><td>展桌 120×60</td><td>黑喇叭長×2、白燈泡×2</td><td>—</td><td class="n">3／4.2</td><td class="bad">3座 5.5A</td><td>—</td><td>填兩次，以 12/3 為準</td></tr>
+<tr><td>4</td><td class="name">林宥宏</td><td>60×60×100</td><td>展桌 60×60</td><td>白長筒</td><td>螢幕 #1~14、品字、VGA-HDMI</td><td class="n">3／3.5</td><td class="bad">4.5A</td><td>—</td><td></td></tr>
+<tr><td>5</td><td class="name">施天鶴</td><td>100×50×100</td><td>Cube A2-1</td><td>—</td><td>螢幕 #19</td><td class="n">2／3.5</td><td class="bad">4A</td><td>靠牆</td><td><span class="tag warn">沒借電源線、視源線</span><span class="tag bad">#19 沒預約</span></td></tr>
+<tr><td>6</td><td class="name">胡蝶衫</td><td>60×60×150</td><td>Cube B2-1</td><td>—</td><td>螢幕 #1~14、品字、VGA-HDMI</td><td class="n">2／5</td><td class="bad">1座 2A</td><td>—</td><td></td></tr>
+<tr><td>7</td><td class="name">陳孜函</td><td>60×100×105</td><td>展桌 60×60＋黑展台 30×30×103</td><td>黑長筒</td><td>—</td><td class="n">2／4</td><td class="bad">3座 5.5A</td><td>—</td><td></td></tr>
+<tr><td>8</td><td class="name">張沂如</td><td>80×60×180</td><td>展桌 60×60</td><td>黑長筒</td><td>螢幕、品字、DVI-D、耳機</td><td class="n">3／5</td><td class="ok">同</td><td>靠牆</td><td></td></tr>
+<tr><td>9</td><td class="name">黃家凱</td><td>60×60×100</td><td>展桌 60×60</td><td>—</td><td>—</td><td class="n">1／2.3</td><td class="ok">同</td><td>—</td><td></td></tr>
+<tr><td>10</td><td class="name">李佳霖</td><td>240×60×100（LINE）</td><td>展桌 60×60×2、120×60＋白桌板 120×60</td><td>—</td><td>改投影，不用螢幕、耳機；喇叭；加借 USB Hub</td><td class="n">2→?／7.5</td><td class="ok">7.5A 同</td><td>靠牆；想改 A507</td><td><span class="tag warn">沒借投影機</span><span class="tag warn">forms.gle 還沒回</span></td></tr>
+<tr><td>11</td><td class="name">林安卓</td><td>120×60×100</td><td>Cube A1-1</td><td>彎桿桌燈、黃燈泡</td><td>HDMI-HDMI</td><td class="n">3／5.5</td><td class="bad">圖上沒有</td><td>投影牆面，離牆 2m</td><td><span class="tag bad">A1 沒分到</span><span class="tag warn">沒借投影機</span></td></tr>
+<tr><td>12</td><td class="name">劉純安＋黃琮婷</td><td>100×50×170</td><td>Cube H3-1</td><td>米家檯燈</td><td>螢幕、品字、DP-DP、喇叭</td><td class="n">3／5.6</td><td class="bad">拆成兩攤各 0.5A</td><td>靠走廊的牆</td><td>一件作品，一個攤位</td></tr>
+<tr><td>13</td><td class="name">吳晏靚</td><td>120×60×150</td><td>Cube A1-2</td><td>彎桿桌燈</td><td>螢幕 #20、品字、HDMI</td><td class="n">3／5</td><td class="ok">同</td><td>—</td><td><span class="tag bad">#20 沒預約</span></td></tr>
+<tr><td>14</td><td class="name">李碧芝</td><td>60×60×100</td><td>展桌 60×60</td><td>黑喇叭彎、黃燈泡</td><td>方形電視、品字、RCA、白盒子</td><td class="n">4／4.5</td><td class="bad">2座 3A</td><td>靠牆</td><td></td></tr>
+<tr><td>15</td><td class="name">洪依樺</td><td>120×60×100</td><td>Cube A1-1</td><td>彎桿桌燈</td><td>—</td><td class="n">2／3</td><td class="ok">同</td><td>靠牆</td><td><span class="tag bad">A1 沒分到</span></td></tr>
+<tr><td>16</td><td class="name">李栩涵</td><td>100×40×60</td><td>展桌 120×60</td><td>白長筒、白燈泡</td><td>螢幕、DVI-D、品字</td><td class="n">4／2.5</td><td class="bad">2座 3A</td><td>—</td><td>第二個設計圖才對</td></tr>
+<tr><td>17</td><td class="name">陳語安</td><td>60×60×60</td><td>展桌 60×60</td><td>黑長筒</td><td>螢幕、視源線（沒寫種類）</td><td class="n">2／4.5</td><td class="bad">5A</td><td>—</td><td><span class="tag warn">問視源線種類</span></td></tr>
+<tr><td>18</td><td class="name">陳璿宇</td><td>60×60×100</td><td>展桌 60×60</td><td>—</td><td>—</td><td class="n">0／0</td><td class="bad">1座 3.5A</td><td>—</td><td></td></tr>
+<tr><td>19</td><td class="name">顏妘容</td><td>60×60×145</td><td>Cube B1~3</td><td>彎桿桌燈</td><td>—</td><td class="n">3／3</td><td class="bad">2座 3.5A</td><td>靠牆</td><td></td></tr>
+<tr><td>20</td><td class="name">郭婉蓁</td><td>60×60×150</td><td>展桌 60×60＋白桌板 60×60</td><td>白長筒</td><td>螢幕、HDMI</td><td class="n">3／5.42</td><td class="bad">2座 5A</td><td>—</td><td><span class="tag warn">沒借電源線</span></td></tr>
+<tr><td>21</td><td class="name">張宜盈</td><td>60×60×100</td><td>Cube B1-1</td><td>—</td><td>螢幕、品字、DVI-D、喇叭</td><td class="n">2／4.8</td><td class="bad">3.7A</td><td>—</td><td>作品名稱、介紹是佔位文字</td></tr>
+<tr><td>22</td><td class="name">曾郁煊</td><td>60×60×100</td><td>展桌 60×60（待確認）</td><td>—</td><td>只借 DVI-D</td><td class="n">3→?／5</td><td class="ok">5A 同</td><td>—</td><td>展桌、插頭數待確認</td></tr>
+<tr><td>23</td><td class="name">羅淑雯</td><td>60×60×100</td><td>展桌 60×60</td><td>—</td><td>雙孔三座延長線</td><td class="n">1／2</td><td class="bad">5A</td><td>—</td><td>設計圖還沒交</td></tr>
+<tr><td>24</td><td class="name">良家美</td><td>160×130×160</td><td>黑展台 25×25×101</td><td>—</td><td>—</td><td class="n">2／0.2</td><td class="bad">3A</td><td>五樓中庭靠水泥牆、面向窗</td><td></td></tr>
+<tr><td>25</td><td class="name">吳祈璇</td><td>200×200×150</td><td>展桌 120×60＋白桌板 120×60＋Cube C1-1</td><td>黑長筒</td><td>螢幕、品字</td><td class="n">4／6</td><td class="bad">3座 4A</td><td>—</td><td><span class="tag bad">借兩種展台</span></td></tr>
+<tr><td>26</td><td class="name">李翰</td><td>60×60×120</td><td>展桌 60×60×2</td><td>—</td><td>螢幕、品字、VGA-HDMI</td><td class="n">2／3</td><td class="bad">1A</td><td>—</td><td></td></tr>
+<tr><td>27</td><td class="name">趙淳祺</td><td>45×45×130</td><td>黑展台 45×45×121</td><td>黑喇叭長、黃燈泡</td><td>—</td><td class="n">2／3.5</td><td class="bad">4座 5A</td><td>—</td><td></td></tr>
+<tr><td>28</td><td class="name">黃琬晴</td><td>200×200×200</td><td>Truss 200×6、關節×4</td><td>—</td><td>HDMI、HDMI-mini</td><td class="n">2／10</td><td class="bad">圖上沒有</td><td>暗處、小房間或攝影棚</td><td><span class="tag warn">要投影？</span></td></tr>
+<tr><td>29</td><td class="name">廖禹涵</td><td>60×60×100</td><td>展桌 60×60＋白桌板 60×60</td><td>—</td><td>耳機</td><td class="n">4／5</td><td class="bad">4A</td><td>光線穩定</td><td></td></tr>
+<tr><td>30</td><td class="name">賀昭馨</td><td>120×60×75</td><td>展桌 120×60</td><td>黑喇叭長、黃燈泡</td><td>—</td><td class="n">2／1.2</td><td class="bad">圖上沒有</td><td>靠牆</td><td>黑喇叭長沒分到（燈可自備）</td></tr>
+<tr><td>31</td><td class="name">陳舒芃</td><td>3 個裝置，各約 6×2×7</td><td>展桌 60×60</td><td>—</td><td>—</td><td class="n">1／3</td><td class="bad">3座 3.8A</td><td>—</td><td></td></tr>
+<tr><td>32</td><td class="name">江宇睿</td><td>60×60×100</td><td>Cube B1-1</td><td>—</td><td>螢幕、耳機、品字、DVI-D</td><td class="n">2／2</td><td class="bad">3座 4.5A</td><td>靠牆</td><td></td></tr>
+<tr><td>33</td><td class="name">陳香凝</td><td>30×30×30</td><td>展桌 60×60</td><td>黃燈泡、白燈泡（沒借燈具）</td><td>—</td><td class="n">1／3</td><td class="bad">2座 6A</td><td>—</td><td><span class="tag warn">燈泡要裝在哪</span></td></tr>
+<tr><td>34</td><td class="name">余佳蓁</td><td>60×60×100</td><td>展桌 60×60＋白桌板 61×61</td><td>黑長筒</td><td>—</td><td class="n">3／4</td><td class="bad">3A</td><td>—</td><td></td></tr>
+<tr><td>35</td><td class="name">陳采妍</td><td>60×60×100</td><td>展桌 60×60＋白桌板 60×60</td><td>—</td><td>螢幕 #20、HDMI、品字（長）、三轉二</td><td class="n">3／3.5</td><td class="bad">4.5A</td><td>亮一點</td><td><span class="tag bad">#20 沒預約</span>可改 #1~14</td></tr>
+<tr><td>36</td><td class="name">簡廷安</td><td>60×60×100</td><td>展桌 60×60</td><td>黑長筒</td><td>螢幕、品字、HDMI</td><td class="n">2／2</td><td class="bad">0座 0A</td><td>—</td><td></td></tr>
+<tr><td>37</td><td class="name">唐承恩</td><td>60×60×100</td><td>展桌 60×60</td><td>—</td><td>—</td><td class="n">2／4</td><td class="bad">4.6A</td><td>—</td><td></td></tr>
+<tr><td>38</td><td class="name">林子格</td><td>120×120×50</td><td>Cube E4＋E1</td><td>—</td><td>—</td><td class="n">3／2</td><td class="bad">2座 1.5A</td><td>暗一點、小空間</td><td><span class="tag bad">E4 沒預約</span></td></tr>
+<tr><td>39</td><td class="name">Samuel</td><td>牆寬 350×高 250，離牆 150</td><td>—</td><td>舞台燈＋燈架</td><td>HDMI、大音響</td><td class="n">4／12</td><td class="bad">圖上沒有</td><td>暗房或戶外、投影、天花板掛線；表演 10 分鐘</td><td><span class="tag bad">燈、音響沒預約</span></td></tr>
+<tr><td>40</td><td class="name">溝口璃溫</td><td>60×60×100</td><td>Cube B1-1</td><td>白長筒、白喇叭長、白燈泡</td><td>—</td><td class="n">2／3</td><td class="bad">3座 5A</td><td>—</td><td></td></tr>
+<tr><td>41</td><td class="name">黃冠文</td><td>120×60×100</td><td>展桌 120×60</td><td>白長筒×2、白燈泡×2</td><td>螢幕、電源線</td><td class="n">4／4</td><td class="bad">圖上沒有</td><td>—</td><td><span class="tag warn">沒借視源線</span></td></tr>
+<tr><td>42</td><td class="name">劉珈佑</td><td>150×150×200</td><td>Cube B1</td><td>—</td><td>短焦投影機、HDMI、USB-C→HDMI、喇叭</td><td class="n">4／3.5</td><td class="bad">0座 0A</td><td>平整牆面投影</td><td><span class="tag bad">投影機沒預約</span></td></tr>
+<tr><td>43</td><td class="name">吳亮妍</td><td>180×220×120</td><td>—</td><td>—</td><td>方形電視、白盒子、RCA、HDMI、耳機、喇叭</td><td class="n">3／2</td><td class="bad">3座 4A</td><td>中庭靠窗 F5、旁邊不要太吵</td><td><span class="tag warn">遲交 24 分</span></td></tr>
+<tr><td>44</td><td class="name">Ismail</td><td class="muted">?</td><td>展桌 60×60</td><td>—</td><td>投影機×2、HDMI、喇叭、三孔六座</td><td class="n muted">?</td><td class="bad">圖上沒有</td><td class="muted">?</td><td>英文表單，這份試算表沒有，資料取自「器材總表」</td></tr>
+<tr><td>—</td><td class="name muted">黃子宸、鄭涵如、楊廂甯、黃宸</td><td colspan="8" class="bad">沒填表單</td></tr>
+</tbody></table></div>
+</div>
+</body>
+</html>
